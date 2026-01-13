@@ -1,8 +1,32 @@
-const faq = document.getElementById("faq");
+let contactform = document.getElementById("contactform");
+let nameV = document.getElementById("name");
+let message = document.getElementById("message");
 
-faq.addEventListener("click", (e) => {
-    if (e.target.classList.contains("question")) {
-        const answer = e.target.nextElementSibling;
-        answer.style.display = answer.style.display === "block" ? "none" : "block";
+let nameError = document.getElementById("nameError");
+let msgError = document.getElementById("msgError");
+
+
+contactform.addEventListener("submit", (e) => {
+    e.preventDefault();
+    let isValid = true;
+    if (nameV.value === "") {
+        nameError.textContent = "Name is required";
+        isValid = false;
+    } else {
+        nameError.textContent = "";
+
     }
-});
+
+    if (message.value === "") {
+        msgError.textContent = "messasge is required";
+        isValid = false;
+    } else {
+        msgError.textContent = "";
+
+    }
+
+    if (isValid) {
+        alert("Form submitted successfully");
+        contactform.reset();
+    }
+})

@@ -3,39 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <style>
-    .question{
-      cursor: pointer;
-    }
-    .answer{
-      display: none;
-    }
-  </style>
+  <title>Form validation</title>
 </head>
 <body>
-  <h2>FAQs</h2>
+  <h2>Contact Us</h2>
+  <form  id="contactform">
+    <input type="text" id="name" placeholder="enter name"> <br><br>
+    <small id="nameError"></small><br>
+    <textarea id="message" placeholder="enter message"></textarea> <br><br>
+    <small id="msgError"></small><br>
 
-<div id="faq">
+    <button type="submit">Send</button>
 
-  <div class="item">
-    <h3 class="question">What is JavaScript?</h3>
-    <p class="answer">JavaScript is a programming language.</p>
-  </div>
 
-  <div class="item">
-    <h3 class="question">What is Event Bubbling?</h3>
-    <p class="answer">Event moves from child to parent.</p>
-  </div>
-
-  <div class="item">
-    <h3 class="question">What is Event Delegation?</h3>
-    <p class="answer">Parent handles child events.</p>
-  </div>
-
-</div>
-
-<script src="script.js"></script>
+  </form>
+  <script src="script.js"></script>
   
 </body>
 </html>
